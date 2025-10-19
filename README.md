@@ -14,6 +14,6 @@ Each element includes a `data-testid` for automated testing.
 
 ## ⚙️ How to Run Locally
 ```bash
-git clone https://github.com/yourusername/frontend-wizard-profile.git
-cd frontend-wizard-profile
+git clone https://github.com/yourusername/frontend-wizard-profile-card.git
+cd frontend-wizard-profile-card
 open index.html
