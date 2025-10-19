@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontend Wizard Profile Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <article data-testid="test-profile-card" class="profile-card">
+    <header>
+      <h2 data-testid="test-user-name">Ahmad Abdurrahman Muhammad</h2>
+    </header>
+
+    <figure class="avatar">
+      <img 
+        src="./avatar.jpg" 
+        alt="User avatar"
+        data-testid="test-user-avatar"
+      />
+    </figure>
+
+    <p data-testid="test-user-bio">
+      A passionate frontend developer and health science student who loves merging technology and creativity.
+    </p>
+
+    <p>
+      Current Time (ms): 
+      <span data-testid="test-user-time" id="currentTime"></span>
+    </p>
+
+    <nav data-testid="test-user-social-links">
+      <ul>
+        <li><a data-testid="test-user-social-twitter" href="https://twitter.com/" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+        <li><a data-testid="test-user-social-github" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a data-testid="test-user-social-linkedin" href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </nav>
+
+    <section>
+      <h3>Hobbies</h3>
+      <ul data-testid="test-user-hobbies">
+        <li>Coding</li>
+        <li>Reading</li>
+        <li>Photography</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Dislikes</h3>
+      <ul data-testid="test-user-dislikes">
+        <li>Procrastination</li>
+        <li>Noise</li>
+        <li>Unclear documentation</li>
+      </ul>
+    </section>
+  </article>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Wizard Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <article data-testid="test-profile-card" class="profile-card">
+        <header>
+            <h2 data-testid="test-user-name">Ahmad Abdurrahman Muhammad</h2>
+        </header>
+        <p data-testid="test-user-bio">A fullstack developer</p>
+        <figure class="avatar">
+            <img src="" alt="User's Avatar"  data-testid="test-user-avatar">
+            <figcaption>Profile Picture</figcaption>
+        </figure>
+        <nav data-testid="test-user-social-links">
+            <ul>
+                <li><a href="https://twitter.com" data-testid="test-user-social-twitter">Twitter</a></li>
+                <li><a href="https://github.com" data-testid="test-user-social-githubr">GitHub</a></li>
+            </ul>
+        </nav>
+        <section>
+            <h3>Hobbies</h3>
+            <ul data-testid="test-user-hobbies">
+                <li>
+                    Football
+                </li>
+                <li>
+                    Coding
+                </li>
+                <li>
+                    Eating
+                </li>
+            </ul>
+        </section>
+        <section>
+            <h3>Dislikes</h3>
+            <ul data-testid="test-user-dislikes">
+                <li>
+                    Dancing
+                </li>
+                <li>
+                    Poverty
+                </li>
+            </ul>
+        </section>
+        <p>
+            Current Time:
+            <span data-testid="test-user-time" id="currentTime"></span>
+        </p>
+    </article>
+    <script src="script.js"></script>
+    
+</body>
+</html> -->
