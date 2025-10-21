@@ -145,6 +145,63 @@ li {
   }
 }
 
+/* ===== About Me Page ===== */
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+label{
+  font-weight: 600;
+  margin-bottom: 4px;
+  /* font-family: 'Times New Roman', Times, serif; */
+}
+input, textarea{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+button{
+  background: #0077ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  /* font-size: 1rem; */
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+button:hover{
+  background-color: #005fc7;
+}
+.error{
+  color: red;
+  font-size: 0.86rem;
+}
+.success{
+  color: green;
+  font-size: 0.86rem;
+}
+
+/* ==== About Page ==== */
+
+.about-page{
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.about-page h3{
+  color: #0077ff;
+  margin-top: 1.5rem;
+}
+
+
 /* body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background-color: #f5f7fa;
